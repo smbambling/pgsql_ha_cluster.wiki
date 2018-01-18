@@ -7,7 +7,7 @@ Building a highly avialable multi-node PostgreSQL cluster, using freely avilable
 Three node HotStandby HA cluster
 
 ## HA Cluster Installation
-The required are avilable and included in the base/updates repositories for Centos 6.x.
+The required are available and included in the base/updates repositories for Centos 6.x.
 
 From my readings and research it is also possible to use heartbeat 3.x with Pacemaker to achive similar results.  I've decided to go with Corosync as its backed by Red Hat and Suse and it looks to have more active development.  Not to memtion that the Pacemaker projects recommends you should use Corosync.
 
